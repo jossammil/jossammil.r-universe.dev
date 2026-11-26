@@ -2,7 +2,7 @@
 
 The package registry for <https://jossammil.r-universe.dev>, built by
 [R-universe](https://r-universe.dev): binaries for Windows, macOS and Linux,
-and WebAssembly builds for webR (used by [denr](https://github.com/jossammil/pocket-r)).
+and WebAssembly builds for webR (used by [denr](https://github.com/jossammil/denr)).
 
 - **scratchy**: hand-drawn charts, drawings and slides in the Excalidraw style
 - **plank**: a fast data viewer in one HTML file
